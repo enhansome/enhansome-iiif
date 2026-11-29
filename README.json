@@ -245,7 +245,7 @@
             "open_issues": 9,
             "owner": "libops",
             "repo": "triplet",
-            "stars": 6,
+            "stars": 7,
             "topics": [
               "docker",
               "golang",
@@ -627,7 +627,7 @@
             "id": 1027401250,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-22T14:44:19Z",
+            "last_commit": "2026-11-29T15:04:34Z",
             "open_issues": 8,
             "owner": "nakamura196",
             "repo": "iiif-kasane",
@@ -1070,7 +1070,7 @@
             "open_issues": 75,
             "owner": "dezoomify",
             "repo": "dezoomify-rs",
-            "stars": 1045,
+            "stars": 1044,
             "topics": [
               "deepzoom",
               "dezoomify",
@@ -2933,7 +2933,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:39:17.400Z",
+    "last_updated": "2026-11-29T17:58:45.485Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome IIIF-related resources",
