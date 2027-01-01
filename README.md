@@ -93,17 +93,17 @@ These servers support the IIIF Image API. Some may also have support for the Pre
 
 * [Loris](https://github.com/loris-imageserver/loris) ⭐ 217 | 🐛 107 | 🌐 Python | 📅 2023-09-07 - Written in Python.
 * [go-iiif](https://github.com/thisisaaronland/go-iiif) ⭐ 98 | 🐛 51 | 🌐 Go | 📅 2026-12-01 - IIIF server written in go (fork of [greut/iiif](https://github.com/greut/iiif) ⭐ 11 | 🐛 3 | 🌐 Go | 📅 2021-02-15).
-* [RAIS](https://github.com/uoregon-libraries/rais-image-server) ⭐ 84 | 🐛 10 | 🌐 Go | 📅 2026-09-29 - 100% open source tile server for JP2 images written in Go.
+* [RAIS](https://github.com/uoregon-libraries/rais-image-server) ⭐ 84 | 🐛 11 | 🌐 Go | 📅 2026-12-31 - 100% open source tile server for JP2 images written in Go.
 * [riiif](https://github.com/curationexperts/riiif) ⭐ 40 | 🐛 17 | 🌐 Ruby | 📅 2026-10-26 - Written in Ruby as a Rails engine.
 * [Hymir IIIF Server](https://github.com/dbmdz/iiif-server-hymir) ⚠️ Archived - IIIF server written in Java supporting IIIF Image and Presentation API.
 * [iiif\_s3](https://github.com/cmoa/iiif_s3) ⭐ 31 | 🐛 2 | 🌐 Ruby | 📅 2017-11-26 - Ruby library for generating a static IIIF level 0 Image and Presentation API server on Amazon S3.
 * [Wolpi](https://github.com/dbmdz/wolpi) ⭐ 19 | 🐛 1 | 🌐 Java | 📅 2026-11-24 - A fast and extensible IIIF Image API 2.1 + 3.0 image server based on libvips, supporting Python and JavaScript extensions.
-* [aws-batch-iiif-generator](https://github.com/vt-digital-libraries-platform/aws-batch-iiif-generator) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2024-09-24 - An automated pipeline to generate IIIF tiles and manifests and use AWS S3 as an IIIF image server.
+* [aws-batch-iiif-generator](https://github.com/vt-digital-libraries-platform/aws-batch-iiif-generator) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-12-22 - An automated pipeline to generate IIIF tiles and manifests and use AWS S3 as an IIIF image server.
 * [TremendousIIIF](https://github.com/britishlibrary/TremendousIIIF) ⭐ 8 | 🐛 6 | 🌐 C# | 📅 2023-08-30 - A .NET C# IIIF Image API 2.1 server.
-* [triplet](https://github.com/libops/triplet) ⭐ 7 | 🐛 8 | 🌐 Go | 📅 2026-12-02 - A fast IIIF Image API 3.0 and Presentation API 3.0 server written in Go, powered by [libvips](https://github.com/libvips/libvips) ⭐ 11,855 | 🐛 74 | 🌐 C | 📅 2026-11-30 for image processing.
+* [triplet](https://github.com/libops/triplet) ⭐ 7 | 🐛 4 | 🌐 Go | 📅 2026-12-30 - A fast IIIF Image API 3.0 and Presentation API 3.0 server written in Go, powered by [libvips](https://github.com/libvips/libvips) ⭐ 11,934 | 🐛 93 | 🌐 C | 📅 2027-01-01 for image processing.
 * [SIPI-2](https://github.com/OMAS-IIIF/sipi-2) ⭐ 5 | 🐛 0 | 🌐 C++ | 📅 2026-11-25 - SIPI-2 is a new open-source IIIF Image API 3 server written in C++20. Supports Local and S3-compatible storage, TIFF, JPEG 2000 based on Grok, HTJ2K, JPEG and PNG input, and JPEG, PNG and WebP output. [Release 1.0.0](https://github.com/OMAS-IIIF/sipi-2/releases/tag/v1.0.0) ⭐ 5 | 🐛 0 | 🌐 C++ | 📅 2026-11-25, <https://hub.docker.com/r/lrosenth/sipi-2>
 * [FSI Server](https://www.neptunelabs.com/fsi-server/) - FSI Server is a popular commercial solution for serving high resolution images in multiple formats.  It accompanies the Flash-based FSI Viewer for zoom and pan. [IIIF adaptor for FSI server](https://github.com/jhu-digital-manuscripts/rosa/tree/master/rosa-iiif-endpoint) ⭐ 2 | 🐛 1 | 🌐 Java | 📅 2014-09-05
-* [SIPI](https://github.com/dasch-swiss/sipi) ⭐ 2 | 🐛 1 | 🌐 C++ | 📅 2026-11-27 - IIIFv3 image server written in C++.
+* [SIPI](https://github.com/dasch-swiss/sipi) ⭐ 2 | 🐛 1 | 🌐 C++ | 📅 2026-12-14 - IIIFv3 image server written in C++.
 * [iiif-worker](https://github.com/mkpoli/iiif-worker) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-29 - IIIF Image API 3.0 level 2 server that runs on a Cloudflare Worker with its images in R2, using WebAssembly for the image processing so there is no server process to operate.
 * [Cantaloupe](https://cantaloupe-project.github.io/) - Image server written in Java fully conformant to all IIIF Image API versions through 3.0.
 * [digilib](https://robcast.github.io/digilib/) - Image server written in Java.
@@ -117,7 +117,7 @@ These servers support the IIIF Image API. Some may also have support for the Pre
 
 As defined by Wikipedia a shim is a small library that transparently intercepts an API, changing the parameters passed, handling the operation itself, or redirecting the operation elsewhere. These shims allow you to use an image server that does not currently support IIIF. If you have not implemented an image server yet, this is probably not where you want to start.
 
-* [Flask-IIIF](https://github.com/inveniosoftware/flask-iiif) ⭐ 27 | 🐛 10 | 🌐 Python | 📅 2026-11-26 - Flask extension to support IIIF in Python/Flask applications. See [Flask-IIIF previewer demo](http://flask-iiif.herokuapp.com/previewer) and [Flask-IIIF RESTful demo](http://flask-iiif.herokuapp.com/restful).
+* [Flask-IIIF](https://github.com/inveniosoftware/flask-iiif) ⭐ 27 | 🐛 8 | 🌐 Python | 📅 2026-12-18 - Flask extension to support IIIF in Python/Flask applications. See [Flask-IIIF previewer demo](http://flask-iiif.herokuapp.com/previewer) and [Flask-IIIF RESTful demo](http://flask-iiif.herokuapp.com/restful).
 * [Djatoka Ruby gem](https://github.com/jronallo/djatoka) ⭐ 20 | 🐛 0 | 🌐 Ruby | 📅 2015-11-04 - Convert IIIF URLs into the URLs that Djatoka requires.
 * [Shimmy](https://github.com/mejackreed/shimmy) ⭐ 14 | 🐛 0 | 🌐 Ruby | 📅 2016-03-21 - Ruby gem designed to help you build shims for the IIIF Presentation API.
 * [djiiif](https://github.com/rogerhoward/djiiif) ⚠️ Archived - Package designed to make integrating the IIIF Image API easier by extending Django's ImageField.
@@ -125,14 +125,14 @@ As defined by Wikipedia a shim is a small library that transparently intercepts 
 
 ## IIIF Viewers
 
-* [Internet Archive BookReader](https://github.com/internetarchive/bookreader) ⭐ 1,193 | 🐛 303 | 🌐 JavaScript | 📅 2026-12-01 - A viewer developed by the Internet Archive, specially suited for viewing books.
-* [Tify](https://github.com/subugoe/tify) ⭐ 131 | 🐛 43 | 🌐 JavaScript | 📅 2026-11-04 - Slim and fast IIIF document viewer built with Vue.js.
-* [Mirador](https://projectmirador.org/) - Multi-up workspace. See also [Awesome Mirador list](https://github.com/ProjectMirador/mirador-awesome) ⭐ 46 | 🐛 5 | 📅 2026-02-11.
+* [Internet Archive BookReader](https://github.com/internetarchive/bookreader) ⭐ 1,205 | 🐛 318 | 🌐 JavaScript | 📅 2026-12-31 - A viewer developed by the Internet Archive, specially suited for viewing books.
+* [Tify](https://github.com/subugoe/tify) ⭐ 131 | 🐛 35 | 🌐 JavaScript | 📅 2026-12-22 - Slim and fast IIIF document viewer built with Vue.js.
+* [Mirador](https://projectmirador.org/) - Multi-up workspace. See also [Awesome Mirador list](https://github.com/ProjectMirador/mirador-awesome) ⭐ 46 | 🐛 6 | 📅 2026-02-11.
 * [Glycerine Viewer](https://github.com/Systemik-Solutions/glycerine-viewer) ⭐ 15 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-30 - An elegant and contemporary Vue 3 Viewer with a comprehensive annotation feature set.
 * [Tamerlane](https://github.com/tamerlaneviewer/tamerlane) ⭐ 14 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-11 - A lightweight IIIF viewer prioritising user experience for annotated resources.
 * [Tactum Viewer](https://github.com/FactumFoundation/tactum-viewer) ⭐ 7 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-01 - A web-based viewer for high-resolution 3D surface scans, streaming albedo and height tiles with interactive relighting and measurement tools, with IIIF Presentation 3 and Image API support.
-* [IIIF Kasane](https://kasane.ldas.jp/) - A web viewer for IIIF Presentation 3.0 that layers 3D models, images, audio, video and annotations in one view. Supports comparison, maps, IIIF Content State and the IIIF Curation API. [Source](https://github.com/nakamura196/iiif-kasane) ⭐ 6 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29.
-* [Mirador Video](https://github.com/TETRAS-IIIF/mirador-video) ⭐ 5 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-26 - Mirador 4 fork supporting annotation on videos.
+* [IIIF Kasane](https://kasane.ldas.jp/) - A web viewer for IIIF Presentation 3.0 that layers 3D models, images, audio, video and annotations in one view. Supports comparison, maps, IIIF Content State and the IIIF Curation API. [Source](https://github.com/nakamura196/iiif-kasane) ⭐ 6 | 🐛 12 | 🌐 TypeScript | 📅 2027-01-01.
+* [Mirador Video](https://github.com/TETRAS-IIIF/mirador-video) ⭐ 5 | 🐛 10 | 🌐 JavaScript | 📅 2026-12-18 - Mirador 4 fork supporting annotation on videos.
 * [Allmaps](https://allmaps.org/) – A set of tools for curating, georeferencing and exploring IIIF maps.
 * [Archive Viewer](https://archiveviewer.org/) - A viewer for scanned images from various archives and repositories. (Presentation API v2 only)
 * [CanvasPanel](http://canvas-panel.netlify.com/) - React library to build IIIF Presentation 3 level viewing experiences including support for annotations.
@@ -148,8 +148,8 @@ As defined by Wikipedia a shim is a small library that transparently intercepts 
 
 * [Leaflet-IIIF](https://github.com/mejackreed/Leaflet-IIIF) ⭐ 138 | 🐛 16 | 🌐 JavaScript | 📅 2023-03-09 - Lightweight, extensible IIIF image viewer.
 * [IIIFViewer](https://github.com/klokantech/iiifviewer) ⭐ 53 | 🐛 5 | 🌐 JavaScript | 📅 2019-06-25 - IIIF WebGL / Canvas / DOM mobile-ready fast viewer powered by OpenLayers V3.
-* [Imaging Helper Plugin](https://github.com/msalsbery/OpenSeadragonImagingHelper) ⭐ 18 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-19 - OpenSeadragon plugin with utility functions.
-* [React Canvas Panel](https://github.com/digirati-co-uk/react-iiif-vault?tab=readme-ov-file#canvas-panel) ⭐ 4 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-05 - A wrapper around [Atlas](https://github.com/atlas-viewer/atlas) ⭐ 6 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-16 with IIIF Image API support for image services, and Manifests.
+* [Imaging Helper Plugin](https://github.com/msalsbery/OpenSeadragonImagingHelper) ⭐ 18 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-07 - OpenSeadragon plugin with utility functions.
+* [React Canvas Panel](https://github.com/digirati-co-uk/react-iiif-vault?tab=readme-ov-file#canvas-panel) ⭐ 4 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-23 - A wrapper around [Atlas](https://github.com/atlas-viewer/atlas) ⭐ 6 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-23 with IIIF Image API support for image services, and Manifests.
 * [OpenSeadragon](https://openseadragon.github.io/examples/tilesource-iiif/) - IIIF tile support.
   * [Curtain Viewer](https://github.com/vanda/curtain-viewer) ⭐ 13 | 🐛 9 | 🌐 JavaScript | 📅 2024-09-02 - Viewer based on OpenSeadragon using the curtain-sync plugin for comparing naturally aligned image variants
   * [Scalebar Plugin](https://github.com/NIST-ISG/OpenSeadragonScalebar) ⭐ 5 | 🐛 0 | 📅 2016-04-13 - OpenSeadragon plugin for physical scale overlay.
@@ -161,11 +161,11 @@ As defined by Wikipedia a shim is a small library that transparently intercepts 
 ## Image API Libraries
 
 * [iiif](https://github.com/zimeon/iiif) ⭐ 56 | 🐛 11 | 🌐 Python | 📅 2021-05-05 - Python library providing a reference implementation of the Image API. Also includes a test server and static tile generator.
-* [Node node-iiif](https://github.com/samvera/node-iiif) ⭐ 33 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-30 - a full-featured image processor supporting the IIIF Image API versions 2.1 and 3.0.
+* [Node node-iiif](https://github.com/samvera/node-iiif) ⭐ 33 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-30 - a full-featured image processor supporting the IIIF Image API versions 2.1 and 3.0.
 * [iiif-apis](https://github.com/dbmdz/iiif-apis) ⚠️ Archived - Java IIIF API libraries.
 * [iiif-tiler](https://github.com/glenrobson/iiif-tiler) ⭐ 26 | 🐛 6 | 🌐 Java | 📅 2025-12-19 - Java library for generating static IIIF tiles (compliant with the V2.1 and 3.0 of the IIIF Image API).
-* [image-iiif](https://github.com/conlect/image-iiif) ⭐ 20 | 🐛 4 | 🌐 PHP | 📅 2026-06-22 - PHP 8 package for implementing IIIF Image API 3.
-* [piffle](https://github.com/emory-lits-labs/piffle) ⭐ 20 | 🐛 9 | 🌐 Python | 📅 2026-10-16 - Python library for generating and parsing IIIF Image API URLs.
+* [image-iiif](https://github.com/conlect/image-iiif) ⚠️ Archived - PHP 8 package for implementing IIIF Image API 3.
+* [piffle](https://github.com/emory-lits-labs/piffle) ⭐ 20 | 🐛 10 | 🌐 Python | 📅 2026-10-16 - Python library for generating and parsing IIIF Image API URLs.
 * [iOSTiledViewer](https://github.com/moravianlibrary/iOSTiledViewer) ⭐ 7 | 🐛 3 | 🌐 Swift | 📅 2018-04-23 - IIIF image API and Zoomify viewer for iOS, written in Swift.
 * [iiif\_image\_plug](https://github.com/dainst/iiif_image_plug) ⭐ 7 | 🐛 4 | 🌐 Elixir | 📅 2026-10-30 - an Elixir library that implements the IIIF Image API as a [Plug](https://hexdocs.pm/plug/readme.html).
 * [iiif\_url](https://github.com/NCSU-Libraries/iiif_url) ⭐ 1 | 🐛 1 | 🌐 Ruby | 📅 2016-08-30 - Ruby library for creating and parsing IIIF Image API URLs.
@@ -178,10 +178,12 @@ Various tools for working with images such as cropping tools.
 * [dezoomify-rs](https://github.com/lovasoa/dezoomify-rs) ⚠️ Archived - A command-line tiled image downloader. Support IIIF, Deepzoom and others zoomable image formats.
 * [iiif-dl](https://github.com/ryanfb/iiif-dl) ⭐ 35 | 🐛 4 | 🌐 Ruby | 📅 2026-04-08 - Command-line tile downloader/assembler for IIIF endpoints/manifests. Download full-resolution image sequences from any IIIF server. Currently not compatible with IIIF 3.0.
 * [IIIF-imageManipulation](https://github.com/jbhoward-dublin/iiif-imageManipulation) ⭐ 18 | 🐛 2 | 🌐 JavaScript | 📅 2017-07-31 - UCD's tool to crop images and manipulate via IIIF attributes; integrate with Mirador via plugin.
-* [IIIF Downloader](https://github.com/ClaudioMartino/IIIF-Downloader) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-11-25 - Lightweight Python image downloader that needs only standard libraries (CLI + API + GUI). Compliant with IIIF API 2.0, 2.1 and 3.0.
+* [IIIF Downloader](https://github.com/ClaudioMartino/IIIF-Downloader) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2027-01-01 - Lightweight Python image downloader that needs only standard libraries (CLI + API + GUI). Compliant with IIIF API 2.0, 2.1 and 3.0.
+* [han-forensics](https://github.com/y22t19053/han-forensics) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-17 - Python computational philology toolkit and interactive web bench for auditing IIIF manuscript holdings, separating mislabelled prints and rubbings from manuscripts, matching duplicate rescans via perceptual dHash, and inspecting 180-degree restored scans.
 * [CanvasFinder](https://glenrobson.github.io/CanvasFinder/) - allows you to paste a IIIF Manifest URL into the box below and it will show you all of the Canvases which are present in that manifest.
 * [Compariscope](https://vanda.github.io/iiif-features/) - A demo app by the Victoria & Albert useful for the alignment of overlayed images, served by the IIIF Image API, and providing an interactive viewer for overlayed images, presented fluidly, using responsive image tags.
 * [IIIF cropping tool](https://ncsu-libraries.github.io/iiif-crop-tool/) - Website using [Leaflet-IIIF Cropping](https://bl.ocks.org/mejackreed/6936585f435b60aa9451ae2bc1c199f2) and Jekyll that allow users to enter the URL of a IIIF image and get the URL for the cropped section of the image.
+* [IIIF declared image output limit check](https://kit.chcbz.net/tools/iiif-image-output-limit-check/) - Compares proposed output dimensions against limits copied from IIIF Image API 3 metadata without fetching the image or service metadata.
 * [iiif-download](https://pypi.org/project/iiif-download/) - Python library (CLI + API) to download images from IIIF manifest with metadata extraction, concurrent downloads, and institution-specific constraint handling.
 * [IIIF Image Inspector](https://iiifimage.link/) - a small tool to inspect metadata about IIIF images and demonstrate how their image file URLs may be constructed.
 * [Leaflet-IIIF Cropping](https://bl.ocks.org/mejackreed/6936585f435b60aa9451ae2bc1c199f2) - Example of using Leaflet to provide IIIF cropping.
@@ -189,8 +191,8 @@ Various tools for working with images such as cropping tools.
 
 ## Presentation API Libraries
 
-* [Manifesto](https://github.com/UniversalViewer/manifesto) ⭐ 50 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-25 - IIIF Presentation API client and server utility library.
-* [iiif-prezi3](https://github.com/iiif-prezi/iiif-prezi3) ⭐ 42 | 🐛 37 | 🌐 Python | 📅 2026-11-19 - Presentation 3 Python library.
+* [Manifesto](https://github.com/UniversalViewer/manifesto) ⭐ 50 | 🐛 35 | 🌐 TypeScript | 📅 2026-12-10 - IIIF Presentation API client and server utility library.
+* [iiif-prezi3](https://github.com/iiif-prezi/iiif-prezi3) ⭐ 43 | 🐛 37 | 🌐 Python | 📅 2026-12-16 - Presentation 3 Python library.
 * [iiif-prezi](https://github.com/iiif-prezi/iiif-prezi) ⭐ 35 | 🐛 13 | 🌐 Python | 📅 2024-04-17 - Presentation 2 Python library providing a reference implementation.
 * [O'Sullivan](https://github.com/IIIF/osullivan) ⭐ 33 | 🐛 25 | 🌐 Ruby | 📅 2026-11-13 - Ruby API for creating IIIF manifests.
 * [iiif-apis](https://github.com/dbmdz/iiif-apis) ⚠️ Archived - Java IIIF API libraries.
@@ -198,14 +200,14 @@ Various tools for working with images such as cropping tools.
 * [pyIIIFpres](https://github.com/giacomomarchioro/pyIIIFpres) ⭐ 20 | 🐛 2 | 🌐 Python | 📅 2026-01-21 - A Python module built for easing the construction of JSON manifests compliant with IIIF API 3.0 in a production environment, similarly to iiif-prezi for earlier versions of the protocol.
 * [IIIF Parser](https://github.com/iiif-commons/parser) ⭐ 19 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-06 - An NPM module (Node + Browser) for parsing IIIF Presentation 2.1, 3.0, 4.0 and upgrading from v2 to v3. [demo](https://iiif-studio.netlify.app/)
 * [IIIF Builder](https://github.com/iiif-commons/iiif-builder) ⭐ 17 | 🐛 7 | 🌐 TypeScript | 📅 2024-02-12 - An NPM module for building IIIF Manifests programatically
-* [jiiify-presentation](https://github.com/ksclarke/jiiify-presentation) ⭐ 13 | 🐛 3 | 📅 2026-11-17 - A Java IIIF Presentation library.
-* [cozy-iiif](https://github.com/rsimon/cozy-iiif) ⭐ 12 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-27 - A developer-friendly TypeScript API for working with IIIF resources.
+* [jiiify-presentation](https://github.com/ksclarke/jiiify-presentation) ⭐ 13 | 🐛 4 | 📅 2026-12-29 - A Java IIIF Presentation library.
+* [cozy-iiif](https://github.com/rsimon/cozy-iiif) ⭐ 12 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-03 - A developer-friendly TypeScript API for working with IIIF resources.
 * [Manifold](https://github.com/UniversalViewer/manifold) ⭐ 7 | 🐛 11 | 🌐 TypeScript | 📅 2026-04-23 - Wraps Manifesto to provide viewer state and related utilities.
-* [IIIF Helpers](https://github.com/IIIF-Commons/iiif-helpers) ⭐ 6 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-06 - An NPM module with a variety of helpers for working with IIIF Presentation resources.
+* [IIIF Helpers](https://github.com/IIIF-Commons/iiif-helpers) ⭐ 6 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-10 - An NPM module with a variety of helpers for working with IIIF Presentation resources.
 * [tiny-iiif-manifest-authoring-tool](https://github.com/yuta1984/tiny-iiif-manifest-authoring-tool) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2023-08-02 - A node.js web app that provides a one-stop solution for publishing IIIF resources, offering various functionalities from image uploading to IIIF manifest authoring.
 * [iiif-tree-component](https://github.com/edsilv/iiif-tree-component) ⚠️ Archived - IIIF tree menu sortable by date with multi-select capability.
 * [Swiiift](https://github.com/mejackreed/Swiiift) ⭐ 1 | 🐛 0 | 🌐 Swift | 📅 2018-02-07 - IIIF presentation API library for Swift.
-* [IIIF.Manifest.Serializer.Net](https://github.com/KiarashMinoo/IIIF.Manifest.Serializer.Net) ⭐ 0 | 🐛 19 | 🌐 C# | 📅 2026-11-30 - A .NET/C# library for building, parsing, converting, and serializing IIIF Presentation API 2.0, 2.1, and 3.0 manifests and collections, with support for related IIIF service payloads and extensions.
+* [IIIF.Manifest.Serializer.Net](https://github.com/KiarashMinoo/IIIF.Manifest.Serializer.Net) ⭐ 0 | 🐛 4 | 🌐 C# | 📅 2027-01-01 - A .NET/C# library for building, parsing, converting, and serializing IIIF Presentation API 2.0, 2.1, and 3.0 manifests and collections, with support for related IIIF service payloads and extensions.
 * [Clover IIIF](https://samvera-labs.github.io/nectar-iiif/) - IIIF front-end React toolkit including a multimedia viewer, image slider, and HTML5 primitives for manifest properties.
 * [tabula-rasa](https://www.npmjs.com/package/tabula-rasa) - npm module for creating and manipulating IIIF manifests.
 * [ViewDir](https://iiif-commons.github.io/) - Documentation on IIIF-related libraries and components, from an open community of designers and developers interested in creating composable and interoperable interfaces for consuming and creating online content.
@@ -222,7 +224,7 @@ These shims allow you to use systems with presentation metadata (e.g. structure 
 * [biiif](https://github.com/edsilv/biiif/) ⭐ 94 | 🐛 23 | 🌐 JavaScript | 📅 2025-01-09 - Organise your files according to a simple naming convention to generate IIIF v3 manifests.
 * [Manifest Editor](https://github.com/bodleian/iiif-manifest-editor) ⭐ 84 | 🐛 23 | 🌐 JavaScript | 📅 2023-03-01 - Web application for importing, viewing, updating, and exporting manifests. See a [demo](https://digital.bodleian.ox.ac.uk/manifest-editor/).
 * [pdiiif](https://github.com/jbaiter/pdiiif) ⭐ 50 | 🐛 9 | 🌐 TypeScript | 📅 2025-10-04 - a JavaScript library to create PDFs from IIIF manifests, completely client-side (with server-based fallback for unsupported browsers).
-* [Digirati Manifest Editor](https://manifest-editor-docs.netlify.app/) - An open-source, IIIF editing tool, designed to provide a visually intuitive interface for creating, editing and updating IIIF Manifests and more. [View on Github](https://github.com/digirati-co-uk/iiif-manifest-editor) ⭐ 45 | 🐛 61 | 🌐 TypeScript | 📅 2026-11-24 | [Demo](https://manifest-editor.digirati.services/)
+* [Digirati Manifest Editor](https://manifest-editor-docs.netlify.app/) - An open-source, IIIF editing tool, designed to provide a visually intuitive interface for creating, editing and updating IIIF Manifests and more. [View on Github](https://github.com/digirati-co-uk/iiif-manifest-editor) ⭐ 45 | 🐛 62 | 🌐 TypeScript | 📅 2026-12-23 | [Demo](https://manifest-editor.digirati.services/)
 * [demetsiiify](https://github.com/jbaiter/demetsiiify) ⭐ 36 | 🐛 16 | 🌐 Python | 📅 2022-12-08 - Web service for creating IIIF manifests from METS/MODS documents.
 * [tropiiify](https://github.com/martimpassos/tropiiify) ⭐ 30 | 🐛 7 | 🌐 JavaScript | 📅 2025-08-27 Tropy plugin that exports images, metadata and annotations as a (level0) IIIF collection.
 * [iiif-producer](https://github.com/ubleipzig/iiif-producer) ⭐ 24 | 🐛 1 | 🌐 Java | 📅 2025-04-17 - A CLI tool that generates IIIF Presentation 2.1 Manifests from METS/MODS (produced by Kitodo).
@@ -244,7 +246,7 @@ These shims allow you to use systems with presentation metadata (e.g. structure 
 
 Tools and resources that provide functionality for presenting IIIF materials in an exhibition-like setting (and potentially other functionality).
 
-* [Exhibition Editor](https://manifest-editor-docs.netlify.app/docs/exhibition-building) - an extension to the [Digirati Manifest Editor](https://github.com/digirati-co-uk/iiif-manifest-editor) ⭐ 45 | 🐛 61 | 🌐 TypeScript | 📅 2026-11-24 which supports the creation and development of IIIF content for storytelling or exhibition style presentations.
+* [Exhibition Editor](https://manifest-editor-docs.netlify.app/docs/exhibition-building) - an extension to the [Digirati Manifest Editor](https://github.com/digirati-co-uk/iiif-manifest-editor) ⭐ 45 | 🐛 62 | 🌐 TypeScript | 📅 2026-12-23 which supports the creation and development of IIIF content for storytelling or exhibition style presentations.
 * [Adno](https://adno.app/en/) - a web application for viewing, editing and sharing narratives and pathways on IIIF images.
 * [Anaver.se](https://anaver.se/) - a web application for loading generative 3D spaces in which users can build exhibitions by hanging IIIF images as frames.
 * [Annona Range Storyboard](https://ncsu-libraries.github.io/annona/range/) - [Annona](https://ncsu-libraries.github.io/annona/) toolkit which allows for the guided viewing of segments of a manifest, in addition to the [Annona Multi Storyboard Viewer](https://ncsu-libraries.github.io/annona/multistoryboard/) for guided comparison of multiple manifests.
@@ -267,7 +269,7 @@ Libraries and applications that support the Content Search API.
 
 * [Ocracoke](https://github.com/NCSU-Libraries/ocracoke) ⭐ 33 | 🐛 21 | 🌐 Ruby | 📅 2022-12-14 - Rails application to create, index, and search text from page images and provide results in IIIF Content Search API format.
 * [Whiiif](https://github.com/mbennett-uoe/whiiif) ⭐ 17 | 🐛 11 | 🌐 Python | 📅 2020-12-16 - Python/Flask/Solr application to index IIIF manifests alongside ALTO representations and provide a IIIF Content Search API endpoint.
-* [Blacklight IIIF Search](https://github.com/boston-library/blacklight_iiif_search) ⭐ 15 | 🐛 6 | 🌐 Ruby | 📅 2026-03-17 - Plugin that provides IIIF Content Search functionality for [Blacklight](https://github.com/projectblacklight/blacklight) ⭐ 800 | 🐛 196 | 🌐 Ruby | 📅 2026-12-01-based Rails applications.
+* [Blacklight IIIF Search](https://github.com/boston-library/blacklight_iiif_search) ⭐ 15 | 🐛 6 | 🌐 Ruby | 📅 2026-12-14 - Plugin that provides IIIF Content Search functionality for [Blacklight](https://github.com/projectblacklight/blacklight) ⭐ 799 | 🐛 193 | 🌐 Ruby | 📅 2026-12-21-based Rails applications.
 * [Annosearch](https://github.com/nationalarchives/annosearch) ⭐ 8 | 🐛 2 | 🌐 TypeScript | 📅 2026-05-05 - TypeScript tool from The National Archives that indexes W3C Web Annotations from IIIF collections and annotation servers (e.g. Miiify) using Quickwit, exposing them via a IIIF Content Search 2.0 API endpoint.
 
 ## Authentication
@@ -323,6 +325,7 @@ Links to help you discover IIIF resources that have been shared, demonstrations 
 
 * [iiif-universe](https://github.com/ryanfb/iiif-universe) ⭐ 27 | 🐛 5 | 🌐 Ruby | 📅 2026-05-08 - Repository that includes links to known IIIF presentation manifest collections.
 * [iNQUIRE source](https://github.com/armadillo-systems/inquire) ⭐ 11 | 🐛 5 | 🌐 JavaScript | 📅 2023-03-03 - Github repository for iNQUIRE.
+* [image-archive](https://github.com/pablosancheznunez/image-archive-py) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-29 - Python package and no-code web studio that reads IIIF manifests and collections, together with museum APIs and OAI-PMH, into one table for research on rights, makers and visual features of collections.
 * [Biblissima IIIF-Collections](https://iiif.biblissima.fr/collections/) - Prototype application that allows you to search across IIIF-compliant manuscripts and rare books dated before 1800.
 * [Cultural Japan](https://cultural.jp/) - Discovery system for IIIF resources in Japan.
 * [detektIIIF2](https://chrome.google.com/webstore/detail/detektiiif2/aaodcobgcadinjipaocibamdfcffpcpp) - a Chrome extension that automatically detects IIIF resources in web pages and offers users a convenient way to collect and reuse them.
@@ -337,7 +340,7 @@ Links to help you discover IIIF resources that have been shared, demonstrations 
 
 ## Annotations
 
-* [IMMARKUS](https://github.com/rsimon/immarkus) ⭐ 70 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-30 - A semantic image annotation tool for researchers, digital humanists and cultural heritage professionals.
+* [IMMARKUS](https://github.com/rsimon/immarkus) ⭐ 70 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-09 - A semantic image annotation tool for researchers, digital humanists and cultural heritage professionals.
 * [liiive](https://github.com/rsimon/liiive) ⭐ 50 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-18 - A tool for real-time collaborative IIIF image annotation.
 * [ALTO to Annotation list](https://github.com/glenrobson/iiif_stuff/tree/master/alto2annotations) ⭐ 20 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-10 - This XSLT converts an ALTO xml document to an annotation lists for use with a IIIF manifests.
 * [Annocoda](https://github.com/jptmoore/annocoda) ⚠️ Archived - Mobile-friendly web app that uses IIIF Content Search 2.0 and Presentation 3.0 to provide image search capabilities
@@ -364,7 +367,8 @@ Links to help you discover IIIF resources that have been shared, demonstrations 
 ### Annotation Clients
 
 * [IIIF Annotation Studio](https://github.com/atomotic/iiif-annotation-studio) ⭐ 15 | 🐛 0 | 🌐 JavaScript | 📅 2019-03-11 - Mirador Viewer packaged as a desktop app (macos, linux) with an embedded annotation endpoint that saves annotations to a local sqlite database.
-* [Mirador Annotation Editor](https://github.com/TETRAS-IIIF/mirador-annotation-editor) ⭐ 11 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-27 : Mirador 4 plugin that adds annotation editing capabilities to Mirador. Embedded in [Mirador Multi User](https://www.mirador-multi-user.com/).
+* [Mirador Annotation Editor](https://github.com/TETRAS-IIIF/mirador-annotation-editor) ⭐ 11 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-28 : Mirador 4 plugin that adds annotation editing capabilities to Mirador. Embedded in [Mirador Multi User](https://www.mirador-multi-user.com/).
+* [Mirador XY Viewer](https://github.com/CRC-Centre-Recherche-Conservation/mirador-xyviewer) ⭐ 4 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-28 - Mirador 4 plugin for visualizing physicochemical analysis data.
 * [Adno](https://adno.app/en/) - a web application for viewing, editing and sharing narratives and pathways on IIIF images.
 * [Annonatate](https://annonatate.fly.dev/) - Website that allows users to create annotations via their GitHub account. The website saves all the annotations to the user's GitHub. Also makes use of Annona and allows users to create custom Annona views.
 
@@ -382,7 +386,7 @@ Links to help you discover IIIF resources that have been shared, demonstrations 
 Content Management Systems (CMS) modules that implement or leverage the IIIF APIs.
 
 * [IIIF Toolkit](https://github.com/utlib/IiifItems) ⭐ 18 | 🐛 3 | 🌐 JavaScript | 📅 2024-11-08 - IIIF Toolkit by University of Toronto Libraries is a plugin for Omeka Classic (2.3+) that integrates Mirador with a built-in annotator, a manifest generator, Simple Pages shortcodes and Exhibit Builder blocks for a rich presentation experience.
-* [Mirador Viewer Omeka S Module](https://github.com/Daniel-KM/Omeka-S-module-Mirador) ⭐ 9 | 🐛 2 | 🌐 PHP | 📅 2026-11-13 - Omeka S module that integrates the Mirador image viewer.
+* [Mirador Viewer Omeka S Module](https://github.com/Daniel-KM/Omeka-S-module-Mirador) ⭐ 9 | 🐛 2 | 🌐 PHP | 📅 2026-12-15 - Omeka S module that integrates the Mirador image viewer.
 * [IIIF Image Field](https://www.drupal.org/sandbox/sdellis/2421047) - Drupal 7 module that provides an easy way to add IIIF Images to content types, and configure their display. Supports Image API versions 1.0 or 2.0.
 * [IIIF Server Omeka S Module](https://omeka.org/s/modules/IiifServer/) - Omeka S module that implements the IIIF Image and Presentation APIs.
 * [inseri core](https://wordpress.org/plugins/inseri-core/) - a WordPress plugin that introduces scientific and interactive Gutenberg blocks to facilitate open science. The [IIIF Viewer block](https://docs.inseri.swiss/blocks/iiifViewer/) can be fed with a IIIF Manifest. It relies on [Clover](https://samvera-labs.github.io/clover-iiif/) viewer and allows the usage of the API Manifest to view images and audio/visual content.
@@ -394,7 +398,7 @@ Wiki software tools that implement or leverage the IIIF APIs
 
 * MediaWiki extensions developed for the [CODECS](https://codecs.vanhamel.nl) website:
   * [Mirador](https://github.com/a-g-van-hamel-foundation/Mirador) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2026-06-23 - MediaWiki extension which offers the Mirador Viewer along with a number of open-source plugins.
-  * [IIIF](https://github.com/a-g-van-hamel-foundation/IIIF) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-31 - a suite of tools and API services for working with IIIF on a wiki. Its features focus on annotations, collections, range editing, customisable forms, image files from MediaWiki sites and integration with Semantic MediaWiki.
+  * [IIIF](https://github.com/a-g-van-hamel-foundation/IIIF) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-21 - a suite of tools and API services for working with IIIF on a wiki. Its features focus on annotations, collections, range editing, customisable forms, image files from MediaWiki sites and integration with Semantic MediaWiki.
 
 ## Hosting
 
@@ -413,7 +417,7 @@ Internet file hosting that provides IIIF support (including both paid and free o
 These are resources that are specifically useful for working with newspapers. Many of them are outputs of the [IIIF Newspaper Community Group](http://iiif.io/community/groups/newspapers/) (now on hiatus).
 
 * [Populating the Annotation Store with IIIF Annotation List](https://github.com/glenrobson/SimpleAnnotationServer/blob/master/doc/PopulatingAnnotations.md) ⭐ 104 | 🐛 25 | 🌐 JavaScript | 📅 2026-03-01 - Provides instructions on how to edit OCR text using annotations in Mirador.
-* [Open ONI (Open Online Newspaper Initiative)](https://github.com/open-oni/open-oni) ⭐ 58 | 🐛 88 | 🌐 Python | 📅 2026-09-15 - Open Online Newspaper Initiative (Open ONI) is a community-maintained project to make historic American newspapers browsable and searchable on the web.
+* [Open ONI (Open Online Newspaper Initiative)](https://github.com/open-oni/open-oni) ⭐ 58 | 🐛 87 | 🌐 Python | 📅 2026-09-15 - Open Online Newspaper Initiative (Open ONI) is a community-maintained project to make historic American newspapers browsable and searchable on the web.
 * [ndnp\_iiif](https://github.com/umd-mith/ndnp_iiif) ⭐ 12 | 🐛 5 | 🌐 JavaScript | 📅 2016-06-07 - Python program for turning [National Digital Newspaper Program data](https://www.loc.gov/ndnp/) into static IIIF JSON that is ready for mounting on the Web.
 * [IIIF Newspapers Google Drive Folder](https://goo.gl/jNFfVw) - Working documents of the Interest Group for meeting minutes, and working drafts of best practices, etc.
 * [Welsh Newspapers Online](http://newspapers.library.wales/) - Provides access to over 1 million newspaper pages using the IIIF Image API.
@@ -445,8 +449,9 @@ Science, Technology, Engineering, Math/Medicine
 * [Moviemaps](https://www.leventhalmap.org/articles/roll-the-tape-with-moviemaps/) - a way to pair a video discussion with digital collections objects that zoom and pan while synchronized with the video, while still allowing free exploration.
 * [Mouse-over animation](https://xn--blaufusstlpel-qmb.de/) - Animated IIIF images on mouse over, look at the hero section, drag to right to reveal more animations.
 * [Old Map Room](https://itunes.apple.com/us/app/old-map-room/id1347431506) - An AppleTV application that uses IIIF to turn any room into a map room.
-* [Paintpane](https://github.com/begineri/Paintpane) ⭐ 0 | 🐛 0 | 🌐 Go | 📅 2026-12-01 - A free Windows 10/11 tray app that sets paintings from museums' open-access collections as desktop and lock screen wallpaper and changes them on a schedule. It loads images through the IIIF Image API of the Art Institute of Chicago, the Getty, the National Gallery of Art, the National Palace Museum, Paris Musées, the Rijksmuseum, SMK and Yale.
+* [Paintpane](https://github.com/begineri/Paintpane) ⭐ 4 | 🐛 0 | 🌐 Go | 📅 2026-12-14 - A free Windows 10/11 tray app that sets paintings from museums' open-access collections as desktop and lock screen wallpaper and changes them on a schedule. It loads images through the IIIF Image API of the Art Institute of Chicago, the Getty, the National Gallery of Art, the National Palace Museum, Paris Musées, the Rijksmuseum, SMK and Yale.
 * [Puzzles! Powered by IIIF](http://puzzle.mikeapps.me/) - Drag-and-drop image tile puzzles created by Michael Appleby, Yale Center for British Art.
+* [Relational Catalogue](https://adamdaleywilson-relational-catalogue.org/) - A catalogue of one living artist, with a IIIF Presentation 3 manifest for each photographed work ([example](https://adamdaleywilson-relational-catalogue.org/iiif/manifests/W-000017.json)) and the reason and evidence for each connection between works.
 * [Sleep Stories](https://wellcometrust.github.io/annotation-viewer/quilt/) - Experiment with the W3C Web Annotation Data Model. The  annotations present a sequence of stories associated with a large image. Optimised for mobile. Created by Andrew Dyton and Stephen Fraser, Digirati, for Wellcome Collection.
 * [Medieval Word Maker](http://blalbrit.github.io/iiif_make_words.html) - a Medieval Word Maker, created by Ben Albritton, Stanford University Libraries.
 * [Storiiies](http://storiiies.cogapp.com/) - Cogapp's showcase of recent experiments in digital storytelling using IIIF.
@@ -496,4 +501,4 @@ To the extent possible under law, all contributors waive all copyright and relat
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
